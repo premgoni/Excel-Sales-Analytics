@@ -96,3 +96,7 @@ The objective is to provide actionable business insights through interactive rep
 - Developed KPI-driven dashboards.
 - Applied data modeling best practices.
 - Enhanced business decision-making through analytics.
+- ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power%20Query-742774?style=for-the-badge)
+![DAX](https://img.shields.io/badge/DAX-FFB000?style=for-the-badge)
+![Analytics](https://img.shields.io/badge/Data%20Analytics-blue?style=for-the-badge)
