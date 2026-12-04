@@ -118,3 +118,10 @@ The objective is to provide actionable business insights through interactive rep
 - Developed KPI-driven dashboards.
 - Applied data modeling best practices.
 - Enhanced business decision-making through analytics.
+- ---
+
+## 📜 Certificate
+
+**Microsoft Excel – Course Completion Certificate**
+
+[📄 View Excel Certificate](Excel%20Certificate.pdf)
