@@ -78,7 +78,8 @@ The objective is to provide actionable business insights through interactive rep
 
 ## 📷 Dashboard Preview
 
-![Dashboard Screenshot](images/dashboard.png)
+![Dashboard Screenshot]<img width="770" height="1027" alt="Customer Performance Report(1)" src="https://github.com/user-attachments/assets/573ec482-86c9-40a0-8da0-99ad844931dd" />
+
 
 ---
 
