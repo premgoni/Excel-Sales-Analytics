@@ -78,11 +78,11 @@ The objective is to provide actionable business insights through interactive rep
 
 ## 📷 Dashboard Preview
 
-<img width="770" height="1027" alt="Customer Performance Report(1)" src="https://github.com/user-attachments/assets/573ec482-86c9-40a0-8da0-99ad844931dd" />
-<img width="721" height="687" alt="Customer Performance Report(2)" src="https://github.com/user-attachments/assets/0fab8242-2845-4fcb-bd9b-a6f56fdc0420" />
-<img width="712" height="735" alt="Market Performance vs Target Report" src="https://github.com/user-attachments/assets/a2fe7f75-572c-414b-ba48-8577644a774a" />
-<img width="717" height="966" alt="Fiscal Year Report" src="https://github.com/user-attachments/assets/5c4ce4a8-8aa9-4423-b0d5-d6e4b12cd196" />
-<img width="732" height="760" alt="Markets Report" src="https://github.com/user-attachments/assets/29a50efc-0e13-4034-ae9a-2996a505f432" />
+<img width="770"  alt="Customer Performance Report(1)" src="https://github.com/user-attachments/assets/573ec482-86c9-40a0-8da0-99ad844931dd" />
+<img width="721"  alt="Customer Performance Report(2)" src="https://github.com/user-attachments/assets/0fab8242-2845-4fcb-bd9b-a6f56fdc0420" />
+<img width="712"  alt="Market Performance vs Target Report" src="https://github.com/user-attachments/assets/a2fe7f75-572c-414b-ba48-8577644a774a" />
+<img width="717"  alt="Fiscal Year Report" src="https://github.com/user-attachments/assets/5c4ce4a8-8aa9-4423-b0d5-d6e4b12cd196" />
+<img width="732"  alt="Markets Report" src="https://github.com/user-attachments/assets/29a50efc-0e13-4034-ae9a-2996a505f432" />
 
 
 
