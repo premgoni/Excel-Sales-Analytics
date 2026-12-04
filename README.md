@@ -1,42 +1,98 @@
-## Sales Report :
+# 📊 Excel Sales & Finance Analytics
 
+## 🚀 Project Overview
+This project analyzes sales and financial performance using Excel, Power Query, Power Pivot, and DAX.
 
-- **Project objective:** 
+The objective is to provide actionable business insights through interactive reports and data-driven analytics.
 
-    **1.** Create a _[customer performance report](https://github.com/premgoni/Excel-Sales-Analytics/blob/main/Customer%20Performance%20Report.pdf)_
+---
 
-    **2.** Conduct a comprehensive comparison between _[market performance and sales targets](https://github.com/premgoni/Excel-Sales-Analytics/blob/main/Market%20Performance%20vs%20Target%20Report.pdf)_
+## 📈 Sales Analytics
 
-- **Purpose of sales analytics:** Empower businesses to monitor and evaluate their sales activities and performance.
+### Objectives
+✅ Create a Customer Performance Report
 
-- **Importance of analyzing sales data:** Identify sales patterns and track key performance indicators (KPIs).
+✅ Compare Market Performance vs Sales Targets
 
-- **Role of reports:** Determine effective customer discounts, facilitate negotiations with consumers, and identify potential business expansion opportunities in promising countries.
-  
- ## Finance Report :
+### Business Value
+- Monitor and evaluate sales performance.
+- Identify sales trends and key KPIs.
+- Support customer discount strategies.
+- Discover expansion opportunities in high-potential markets.
 
-- **Project objective:** 
+### Reports
+📄 [Customer Performance Report](Customer%20Performance%20Report.pdf)
 
-    **1.** Create Profit and Loss (P&L) reports by _[Fiscal Year](https://github.com/premgoni/Excel-Sales-Analytics/blob/main/P%26L%20Statement%20by%20Fiscal%20Year.pdf)_
-   **2.** Create Profit and Loss (P&L) reports by _[Markets](https://github.com/premgoni/Excel-Sales-Analytics/blob/main/Market%20Performance%20vs%20Target%20Report.pdf)_
+📄 [Market Performance vs Target Report](Market%20Performance%20vs%20Target%20Report.pdf)
 
-- **Purpose of sales analytics:** Evaluation of financial performance, support decision-making, and facilitate communication with stakeholders.
+---
 
-- **Importance of analyzing Finance data:** Aid in benchmarking against industry peers and previous periods Foundation for budgeting and forecasting.
+## 💰 Finance Analytics
 
-- **Role of reports:** Align financial planning with strategic goals Instill confidence in the organization's financial outlook.
+### Objectives
+✅ Profit & Loss Report by Fiscal Year
 
+✅ Profit & Loss Report by Markets
 
-## Technical & Soft Skills:
-- [x]	Proficiency in ETL methodology (Extract, Transform, Load).
-- [x]	Skills to generate a date table using Power Query.
-- [x]	Ability to derive fiscal months and quarters.
-- [x]	Establishing data model relationships with Power Pivot.
-- [x]	Proficiency in incorporating supplementary data into an existing data model.
-- [x]	Utilizing DAX to create calculated columns.
+### Business Value
+- Evaluate financial performance.
+- Support strategic decision-making.
+- Improve budgeting and forecasting.
+- Enable stakeholder communication.
 
-## Soft Skills:
-- [x]	Refined understanding of Sales & Finance Reports
-- [x]	Designing user-centric reports with empathy in mind.
-- [x]	Optimization of report generation through meticulous fine-tuning.
-- [x]	Developing a systematic approach to devising a report building plan.
+### Reports
+📄 [P&L by Fiscal Year](P%26L%20Statement%20by%20Fiscal%20Year.pdf)
+
+📄 [P&L by Markets](P%26L%20Statement%20by%20Markets.pdf)
+
+---
+
+## 🛠️ Technical Skills
+
+- Power Query (ETL Process)
+- Power Pivot
+- Data Modeling
+- DAX Calculations
+- Fiscal Date Analysis
+- Relationship Management
+- Data Transformation
+- Business Reporting
+
+---
+
+## 🤝 Soft Skills
+
+- Analytical Thinking
+- Problem Solving
+- Business Storytelling
+- Report Optimization
+- Attention to Detail
+- Strategic Planning
+
+---
+
+## 📷 Dashboard Preview
+
+![Dashboard Screenshot](images/dashboard.png)
+
+---
+
+## 🔧 Tools Used
+
+| Tool | Purpose |
+|--------|----------|
+| Excel | Data Analysis |
+| Power Query | ETL |
+| Power Pivot | Data Modeling |
+| DAX | Calculations |
+| Pivot Tables | Reporting |
+
+---
+
+## ⭐ Key Learnings
+
+- Built end-to-end analytics solutions.
+- Created dynamic financial reports.
+- Developed KPI-driven dashboards.
+- Applied data modeling best practices.
+- Enhanced business decision-making through analytics.
