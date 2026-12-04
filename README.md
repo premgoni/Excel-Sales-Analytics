@@ -78,25 +78,24 @@ The objective is to provide actionable business insights through interactive rep
 ## 📊 Dashboard Preview
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/573ec482-86c9-40a0-8da0-99ad844931dd" width="800">
+  <img src="https://github.com/user-attachments/assets/573ec482-86c9-40a0-8da0-99ad844931dd" width="700">
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0fab8242-2845-4fcb-bd9b-a6f56fdc0420" width="800">
+  <img src="https://github.com/user-attachments/assets/0fab8242-2845-4fcb-bd9b-a6f56fdc0420" width="700">
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/a2fe7f75-572c-414b-ba48-8577644a774a" width="800">
+  <img src="https://github.com/user-attachments/assets/a2fe7f75-572c-414b-ba48-8577644a774a" width="700">
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5c4ce4a8-8aa9-4423-b0d5-d6e4b12cd196" width="800">
+  <img src="https://github.com/user-attachments/assets/5c4ce4a8-8aa9-4423-b0d5-d6e4b12cd196" width="700">
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/29a50efc-0e13-4034-ae9a-2996a505f432" width="800">
+  <img src="https://github.com/user-attachments/assets/29a50efc-0e13-4034-ae9a-2996a505f432" width="700">
 </p>
-
 
 ---
 
